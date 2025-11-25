@@ -1,3 +1,5 @@
+package prac1;
+
 public class Product {
     private int id;
     private String name;

@@ -1,4 +1,6 @@
- public class Category {
+package prac1;
+
+public class Category {
         private int id;
         private String name;
 
