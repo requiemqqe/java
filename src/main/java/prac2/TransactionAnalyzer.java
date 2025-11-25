@@ -1,6 +1,5 @@
 package prac2;
 
-// TransactionAnalyzer.java
 
 import java.time.LocalDate;
 import java.time.format.DateTimeFormatter;

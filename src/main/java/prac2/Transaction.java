@@ -1,6 +1,5 @@
 package prac2;
 
-// Transaction.java
 public class Transaction {
     private final String date;
     private final double amount;
